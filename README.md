@@ -57,7 +57,6 @@ Roadmap
 	☐︎	SIEM / monitoreo de seguridad (Wazuh)
 	☐︎	Máquinas virtuales para pentesting (Kali + víctimas) al habilitar VT-x
 	☐︎	Nodo de IA local (Ollama) para proyecto personal
-
-📎 Notas
+Notas
 
 Proyecto documentado con fines de aprendizaje. La información de red (IPs, nombres) corresponde a un entorno de laboratorio privado.
