@@ -1,7 +1,6 @@
 #Home Lab de Ciberseguridad
 
 Laboratorio personal de virtualización, redes y seguridad montado desde cero sobre hardware reutilizado. Lo uso para practicar administración de infraestructura, servicios autoalojados y pentesting en un entorno real y aislado.
-
 Proyecto personal en curso (2026) · Erik Pérez Mercado — Estudiante de Ciberseguridad (UdeG CUGDL)
 
 Arquitectura
